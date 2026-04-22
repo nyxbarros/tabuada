@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #444444;
+}
+
+h1 {
+    color: #fff;
+    font-size: 50px;
+    text-align: center;
+    margin: 20px;
+}
+
+main {
+    width: 750px;
+    height: 370px;
+    margin: 0px auto;
+    padding: 30px;
+    font-size: 20px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.671);
+}
+
+main div {
+    text-align: left;
+    margin: 25px 10px;
+}
+
+main strong {
+    font-size: 30px;
+
+}
+
+footer {
+    margin: 40px;
+    color: #fff;
+    font-size: 25px;
+    text-align: center;
+
+}

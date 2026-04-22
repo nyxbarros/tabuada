@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Hora do Dia</h1>
+    </header>
+    <main>
+        <div>
+            <strong>Número: </strong>
+            <input type="number" id="n">
+            <button onclick="gerar()">Gerar Tabuada</button>
+        </div>
+        <div id = 'tabuada'></div>
+    </main>
+    <footer>
+        <p>© CursoemVídeo</p> var.indexOf(valor)
+    </footer>
+    <script>
+        function gerar() {
+            n = Number(document.querySelector('#n').value)
+            if (document.querySelector('#tabuada').innerHTML != '') {
+                document.querySelector('#tabuada').innerHTML = ''
+            }
+            for (i = 1; i <= 10; i++){
+                document.querySelector('#tabuada').innerHTML += `<p>${n} x ${i} = ${n * i}</p>`
+            }
+            document.querySelector('input').focus()
+            document.querySelector('input').placeholder = n
+        }
+    </script>
+</body>
